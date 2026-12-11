@@ -25,7 +25,7 @@ Here are some ideas to get you started:
 
 ### 🌐 About Me
 - 🌏 **Location:** Sri Lanka 🇱🇰
-- 🔭 **Who am I?** Induwara, a passionate tech learner who loves solving real-world problems through code.
+- 🔭 **Who am I?** Induwara, a passionate tech learner who loves solving real-world problems through computer science.
 - 💻 **What am I currently working on?** Exploring core CS concepts, learning new technologies, and building coding projects.
 - ⚡ **Passionate about:** Full-stack Web Development, Software Engineering,AI & ML and emerging tech.
 - 📫 **How to reach me:** Connect with me via [LinkedIn](https://www.linkedin.com/in/induwara-sinhapruthuvi-1514a93ab) or drop an [email](mailto:ඔයාගේ_induwara24355@gmail.com)!
